@@ -1,16 +1,16 @@
-# Shoulda Matchers [![Gem Version][version-badge]][rubygems] [![Build Status][github-actions-badge]][github-actions] [![Total Downloads][downloads-total]][rubygems] [![Downloads][downloads-badge]][rubygems]
+# nacos
 
-[version-badge]: https://img.shields.io/gem/v/shoulda-matchers.svg
-[rubygems]: https://rubygems.org/gems/shoulda-matchers
-[github-actions-badge]: https://img.shields.io/github/actions/workflow/status/thoughtbot/shoulda-matchers/ci.yml?branch=main
-[github-actions]: https://github.com/thoughtbot/shoulda-matchers/actions
-[downloads-total]: https://img.shields.io/gem/dt/shoulda-matchers.svg
-[downloads-badge]: https://img.shields.io/gem/dtv/shoulda-matchers.svg
-[downloads-badge]: https://img.shields.io/gem/dtv/shoulda-matchers.svg
+[version-badge]: https://img.shields.io/gem/v/nacos.svg
+[rubygems]: https://rubygems.org/gems/nacos
+[github-actions-badge]: https://img.shields.io/github/actions/workflow/status/thoughtbot/nacos/ci.yml?branch=main
+[github-actions]: https://github.com/thoughtbot/nacos/actions
+[downloads-total]: https://img.shields.io/gem/dt/nacos.svg
+[downloads-badge]: https://img.shields.io/gem/dtv/nacos.svg
+[downloads-badge]: https://img.shields.io/gem/dtv/nacos.svg
 
-[![shoulda-matchers][logo]][website]
+[![nacos][logo]][website]
 
-[logo]: https://matchers.shoulda.io/images/shoulda-matchers-logo.png
+[logo]: https://matchers.shoulda.io/images/nacos-logo.png
 [website]: https://matchers.shoulda.io/
 
 Shoulda Matchers provides RSpec and Minitest-compatible one-liners to test
@@ -59,11 +59,11 @@ complex, and error-prone.
 
 ### RSpec
 
-Start by including `shoulda-matchers` in your Gemfile:
+Start by including `nacos` in your Gemfile:
 
 ```ruby
 group :test do
-  gem 'shoulda-matchers', '~> 6.0'
+  gem 'nacos', '~> 6.0'
 end
 ```
 
@@ -121,11 +121,11 @@ end
 
 [Shoulda]: https://github.com/thoughtbot/shoulda
 
-Otherwise, add `shoulda-matchers` to your Gemfile:
+Otherwise, add `nacos` to your Gemfile:
 
 ```ruby
 group :test do
-  gem 'shoulda-matchers', '~> 6.0'
+  gem 'nacos', '~> 6.0'
 end
 ```
 
@@ -356,11 +356,11 @@ end
 
 ### A Note on Testing Style
 
-If you inspect the source code, you'll notice quickly that `shoulda-matchers`
+If you inspect the source code, you'll notice quickly that `nacos`
 is largely implemented using reflections and other introspection methods that
 Rails provides. At first sight, this might seem to go against the common
 practice of testing behavior rather than implementation. However, as the
-available matchers indicate, we recommend that you treat `shoulda-matchers` as
+available matchers indicate, we recommend that you treat `nacos` as
 a tool to help you ensure correct configuration and adherence to best practices
 and idiomatic Rails in your models and controllers - especially for aspects
 that in your experience are often insufficiently tested, such as ActiveRecord
@@ -370,7 +370,7 @@ For testing your application's unique business logic, however, we recommend focu
 behavior and outcomes over implementation details. This approach will better support
 refactoring and ensure that your tests remain resilient to changes in how your code
 is structured. While no generalized testing tool can fully capture the nuances of your
-specific domain, you can draw inspiration from shoulda-matchers to write custom
+specific domain, you can draw inspiration from nacos to write custom
 matchers that align more closely with your application's needs.
 
 ## Matchers
@@ -488,11 +488,11 @@ about any of them, make sure to [consult the documentation][rubydocs]!
 Over time our community has created extensions to Shoulda Matchers. If you've
 created something that you want to share, please [let us know][new-issue]!
 
-- **[shoulda-matchers-cucumber]** – Adds support for using Shoulda Matchers in
+- **[nacos-cucumber]** – Adds support for using Shoulda Matchers in
   Cucumber tests.
 
-[new-issue]: https://github.com/thoughtbot/shoulda-matchers/issues/new
-[shoulda-matchers-cucumber]: https://github.com/majioa/shoulda-matchers-cucumber
+[new-issue]: https://github.com/thoughtbot/nacos/issues/new
+[nacos-cucumber]: https://github.com/majioa/nacos-cucumber
 
 ## Contributing
 
@@ -509,8 +509,8 @@ Shoulda Matchers is tested and supported against Ruby 3.0+, Rails
 - For Ruby < 2.4 and Rails < 4.1 compatibility, please use [v3.1.3][v3.1.3].
 - For Ruby < 3.0 and Rails < 6.1 compatibility, please use [v4.5.1][v4.5.1].
 
-[v3.1.3]: https://github.com/thoughtbot/shoulda-matchers/tree/v3.1.3
-[v4.5.1]: https://github.com/thoughtbot/shoulda-matchers/tree/v4.5.1
+[v3.1.3]: https://github.com/thoughtbot/nacos/tree/v3.1.3
+[v4.5.1]: https://github.com/thoughtbot/nacos/tree/v4.5.1
 
 ## Versioning
 
